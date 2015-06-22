@@ -1,24 +1,14 @@
 # Setup and run new Symfony application
-
 * Open webserver root directory
-
 * Open CMD console
-
 * Execute > php -r "readfile('http://symfony.com/installer');" > symfony
-
 * Execute > php symfony
-
 * Execute > php symfony new my_project_name
-
 * Execute > cd my_project_name/
-
 * Execute > php app/console server:run
-
 # Setup virtual host
 * Open webserver_directory/apache/conf/extra/httpd-vhosts.conf
-
 * Add at the end of the file and save:
-
 `<VirtualHost *:80>`
     `ServerName uselessmeter.local`
     `DocumentRoot "E:\webserver\htdocs\uselessmeter\web"`
@@ -35,14 +25,7 @@
         `</IfModule>`
     `</Directory>`
 `</VirtualHost>`
-
-
-
-
 * Open as administrator c:/windows/system32/drivers/etc/hosts
-
 * Add at the end of the file and save:
-
 > 127.0.0.1 uselessmeter.local
-
 * Restart webserver
