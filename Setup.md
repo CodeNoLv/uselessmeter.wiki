@@ -16,7 +16,9 @@
 
 # Setup virtual host
 * Open webserver_directory/apache/conf/extra/httpd-vhosts.conf
+
 * Add at the end of the file and save:
+
 > <VirtualHost *:80>
 >     ServerName my_project_name.local
 >     DocumentRoot "E:\webserver\htdocs\my_project_name\web"
@@ -33,7 +35,11 @@
 >         </IfModule>
 >     </Directory>
 > </VirtualHost>
+
 * Open as administrator c:/windows/system32/drivers/etc/hosts
+
 * Add at the end of the file and save:
+
 > 127.0.0.1 uselessmeter.local
+
 * Restart webserver
