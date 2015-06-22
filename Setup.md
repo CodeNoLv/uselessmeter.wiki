@@ -20,7 +20,7 @@
 * Add at the end of the file and save:
 
 
-> <VirtualHost *:80>
+<VirtualHost *:80>
     ServerName uselessmeter.local
     DocumentRoot "E:\webserver\htdocs\uselessmeter\web"
     DirectoryIndex app_dev.php
