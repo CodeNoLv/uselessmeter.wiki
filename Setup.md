@@ -29,5 +29,6 @@
 
 3. Open as administrator c:/windows/system32/drivers/etc/hosts
 4. Add at the end of the file and save:
-> 127.0.0.1       uselessmeter.local
+
+> 127.0.0.1 uselessmeter.local
 5. Restart webserver
