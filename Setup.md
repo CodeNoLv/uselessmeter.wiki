@@ -9,22 +9,24 @@
 # Setup virtual host
 * Open webserver_directory/apache/conf/extra/httpd-vhosts.conf
 * Add at the end of the file and save:
-> <VirtualHost *:80>
->     ServerName uselessmeter.local
->     DocumentRoot "E:\webserver\htdocs\uselessmeter\web"
->     DirectoryIndex app_dev.php
->     <Directory "E:\webserver\htdocs\uselessmeter\web">
->         Options Indexes FollowSymLinks MultiViews
->         AllowOverride All
->         Order allow,deny
->         Allow from all
->         <IfModule mod_rewrite.c>
->             RewriteEngine On
->             RewriteCond %{REQUEST_FILENAME} !-f
->             RewriteRule ^(.*)$ /app_dev.php [QSA,L]
->         </IfModule>
->     </Directory>
-> </VirtualHost>
+
+<VirtualHost *:80>
+    ServerName uselessmeter.local
+    DocumentRoot "E:\webserver\htdocs\uselessmeter\web"
+    DirectoryIndex app_dev.php
+    <Directory "E:\webserver\htdocs\uselessmeter\web">
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride All
+        Order allow,deny
+        Allow from all
+        <IfModule mod_rewrite.c>
+            RewriteEngine On
+            RewriteCond %{REQUEST_FILENAME} !-f
+            RewriteRule ^(.*)$ /app_dev.php [QSA,L]
+        </IfModule>
+    </Directory>
+</VirtualHost>
+
 * Open as administrator c:/windows/system32/drivers/etc/hosts
 * Add at the end of the file and save:
 > 127.0.0.1 uselessmeter.local
