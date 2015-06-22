@@ -23,7 +23,7 @@
 >     ServerName my_project_name.local
 >     DocumentRoot "E:\webserver\htdocs\my_project_name\web"
 >     DirectoryIndex app_dev.php
->     <Directory E:\webserver\htdocs\my_project_name\web">
+>     <Directory "E:\webserver\htdocs\my_project_name\web">
 >         Options Indexes FollowSymLinks MultiViews
 >         AllowOverride All
 >         Order allow,deny
