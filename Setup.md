@@ -6,15 +6,16 @@
 * Execute > php symfony new my_project_name
 * Execute > cd my_project_name/
 * Execute > php app/console server:run
+
 # Setup virtual host
 * Open webserver_directory/apache/conf/extra/httpd-vhosts.conf
 * Add at the end of the file and save:
 
 `<VirtualHost *:80>`
-    `ServerName uselessmeter.local`
-    `DocumentRoot "E:\webserver\htdocs\uselessmeter\web"`
+    `ServerName my_project_name.local`
+    `DocumentRoot "E:\webserver\htdocs\my_project_name\web"`
     `DirectoryIndex app_dev.php`
-    `<Directory "E:\webserver\htdocs\uselessmeter\web">`
+    `<Directory "E:\webserver\htdocs\my_project_name\web">`
         `Options Indexes FollowSymLinks MultiViews`
         `AllowOverride All`
         `Order allow,deny`
@@ -29,5 +30,6 @@
 
 * Open as administrator c:/windows/system32/drivers/etc/hosts
 * Add at the end of the file and save:
-> 127.0.0.1 uselessmeter.local
+> 127.0.0.1 my_project_name.local
 * Restart webserver
+* Open at browser http://my_project_name.local/app/example
