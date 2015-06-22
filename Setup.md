@@ -7,6 +7,8 @@
 * Execute > cd my_project_name/
 * Execute > php app/console server:run
 
+[Reference](http://symfony.com/doc/current/book/installation.html#windows-systems)
+
 # Setup virtual host
 * Open webserver_directory/apache/conf/extra/httpd-vhosts.conf
 * Add at the end of the file and save:
