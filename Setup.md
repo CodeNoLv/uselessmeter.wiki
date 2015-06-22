@@ -19,7 +19,6 @@
 
 * Add at the end of the file and save:
 
-
 `<VirtualHost *:80>`
     `ServerName uselessmeter.local`
     `DocumentRoot "E:\webserver\htdocs\uselessmeter\web"`
@@ -36,6 +35,9 @@
         `</IfModule>`
     `</Directory>`
 `</VirtualHost>`
+
+
+
 
 * Open as administrator c:/windows/system32/drivers/etc/hosts
 
