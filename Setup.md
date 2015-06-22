@@ -1,6 +1,6 @@
 # Setup and run new Symfony application
 * Open webserver root directory
-* Open CMD console
+* Open CMD console in opened directory
 * Execute > php -r "readfile('http://symfony.com/installer');" > symfony
 * Execute > php symfony
 * Execute > php symfony new my_project_name
