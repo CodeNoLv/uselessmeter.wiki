@@ -9,3 +9,4 @@
     database_name: gnb_uselessmeter
     database_user: root
     database_password: null`
+![http://symfony.com/doc/current/book/doctrine.html#configuring-the-database](Reference)
