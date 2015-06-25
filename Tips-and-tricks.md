@@ -1,0 +1,7 @@
+# Delete cache
+* Open CMD at project root
+* Execute for Production eviorment > `php app/console cache:clear --env=prod`
+
+or
+
+* Execute for Development eviorment > `php app/console cache:clear --env=dev`
