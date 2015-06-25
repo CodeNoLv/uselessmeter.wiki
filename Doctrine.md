@@ -10,3 +10,7 @@
     database_user: root
     database_password: null`
 [Reference](http://symfony.com/doc/current/book/doctrine.html#configuring-the-database)
+
+# Generate database from Entities
+* Open CMD in project root
+* Execute > `php app/console doctrine:schema:update --force`
