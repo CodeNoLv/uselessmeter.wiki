@@ -1,6 +1,7 @@
 # Setup
 * Open /app/config/parameters.yml
 * Update and save:
+
 `parameters:
     database_driver: pdo_mysql
     database_host: 127.0.0.1
