@@ -1,3 +1,7 @@
+# Enable stacktrace
+
+[Reference](http://stackoverflow.com/questions/14831460/symfony-2-1-enable-disable-stack-traces)
+
 # Delete cache
 * Open CMD at project root
 * Execute for Production eviorment > `php app/console cache:clear --env=prod`
