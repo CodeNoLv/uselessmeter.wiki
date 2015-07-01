@@ -40,6 +40,7 @@
 * Open directory my_project_name/web
 * Open .htaccess
 * Edit and save line:
+
 `RewriteRule .? %{ENV:BASE}/app.php [L]`
 
 to
