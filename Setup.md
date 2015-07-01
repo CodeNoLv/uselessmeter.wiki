@@ -35,3 +35,11 @@
 > 127.0.0.1 my_project_name.local
 * Restart webserver
 * Open at browser http://my_project_name.local/app/example
+
+# Change application environment
+* Open directory my_project_name/web
+* Open .htaccess
+* Edit and save line:
+`RewriteRule .? %{ENV:BASE}/app.php [L]`
+to
+`RewriteRule .? %{ENV:BASE}/app_dev.php [L]`
