@@ -46,3 +46,6 @@
 to
 
 `RewriteRule .? %{ENV:BASE}/app_dev.php [L]`
+
+# Run local Symfony2 server
+* `php app/console server:run --env=local --router=app/config/router_local.php`
