@@ -41,5 +41,7 @@
 * Open .htaccess
 * Edit and save line:
 `RewriteRule .? %{ENV:BASE}/app.php [L]`
+
 to
+
 `RewriteRule .? %{ENV:BASE}/app_dev.php [L]`
