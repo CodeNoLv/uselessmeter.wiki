@@ -6,4 +6,4 @@
 * Versijas uzstādīšana, vienmēr jāveic ar bash /srv/mintos/app/prod.sh, obligāti jānorāda parametri, parametrus skatīt skriptā.
 Reizi nedēļā mysqltuner.pl un neregulāri pt-query-digest analīze mysql slow audita žurnālam
 * Sistēmu atjauninājumi. Jālasa OS pakotņu changelog, jāuzstāda secīgi dev - alpha - beta - prod. Var neuzstādīt kamēr esmu prom, BET jālasa changelog un jāizvērtē ietekme. Pirms virzīt uz nākamo vidi, jāpārbauda ietekmētā funkcionalitāte. Uzstādīšana ar sistēmas downtime, ja ir ietekmētas aplikācijas izmantotās komponentes. Sistēmas nekad nepārstartē!
-* Mēneša pirmajā datumā jāieraksta db backup nodošanai fort (bet tad jau es būšu atpakaļ). Pēdējo DB backup ieliek zip failā ar paroli, zip failu ieraksta CD. CD nodod Mārtiņam Valteram, paroli viņam nosūta caur slack.
+* Mēneša pirmajā datumā jāieraksta db backup nodošanai fort (bet tad jau es būšu atpakaļ). Pēdējo DB backup ieliek zip failā ar paroli, zip failu ieraksta CD.
