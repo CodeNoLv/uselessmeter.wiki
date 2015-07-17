@@ -3,4 +3,4 @@
     transport: gmail
     username: bariss.ivars@gmail.com
     password: xxx
-    delivery_address: ivars.bariss@mintos.lv`
+    delivery_address: ivars.bariss@mintos.lv
