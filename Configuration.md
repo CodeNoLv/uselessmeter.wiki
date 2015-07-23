@@ -1,5 +1,5 @@
 # Swiftmailer with gmail
-```swiftmailer:
+``swiftmailer:
     transport: gmail
     username: bariss.ivars@gmail.com
     password: xxx
