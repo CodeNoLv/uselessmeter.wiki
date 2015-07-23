@@ -6,7 +6,7 @@
     delivery_address: ivars.bariss@mintos.lv
 
 # Parameters
-```# This file is auto-generated during the composer install
+``# This file is auto-generated during the composer install
 parameters:
     mailer_transport: smtp
     mailer_host: localhost
