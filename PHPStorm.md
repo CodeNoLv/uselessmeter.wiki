@@ -1,5 +1,6 @@
 # Format opened file
 * ctrl+alt+l
+
 # Find class or method testfile
 * Select class or method
 * Press ctrl+shift+t
