@@ -1,3 +1,5 @@
+# Rename commited commit
+`git commit --amend -m "New commit message"`
 # Temp untrack file
 `git update-index --assume-unchanged <file>`
 ## Track again
