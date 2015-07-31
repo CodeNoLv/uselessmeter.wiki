@@ -1,3 +1,7 @@
+
+### Copy folder to other directory
+$  sudo cp -r /home/codeno/Downloads/fromfoldername /opt/tofoldername
+
 # Steroids commands 
 
 ## turn on nvm (Node version manager) for Steroids
