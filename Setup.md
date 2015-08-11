@@ -1,11 +1,8 @@
 #  Memcached problem on windows
 * Open app/config/parameters.yml
-* Add at the end of the file:
+* Add at the end of the file as parameter:
 
-`aequasi_cache:
-    instances:
-        default:
-          type: file_system`
+`aequasi_cache_default_type: file_system`
 
 # Setup and run new Symfony application
 * Open webserver root directory
