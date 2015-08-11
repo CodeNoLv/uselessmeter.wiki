@@ -1,3 +1,7 @@
+# Hosts parameters
+    `host.borrowers: l.mintos.lv
+    host.investors: l.mintos.com`
+
 #  Memcached problem on windows
 * Open app/config/parameters.yml
 * Add at the end of the file as parameter:
