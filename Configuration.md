@@ -1,5 +1,6 @@
 # Windows wkhtmltopdf config
 * Config yml
+
 `` knp_snappy:
   pdf:
     enabled:    true
