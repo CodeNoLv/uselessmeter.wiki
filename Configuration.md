@@ -1,3 +1,10 @@
+# Windows wkhtmltopdf config
+* Config yml
+`` knp_snappy:
+  pdf:
+    enabled:    true
+    binary:     "\"C:\\Program Files\\wkhtmltopdf\\bin\\wkhtmltopdf.exe\""
+    options:    []``
 # Swiftmailer with gmail
 ``swiftmailer:
     transport: gmail
