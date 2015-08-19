@@ -1,3 +1,6 @@
+# Generate migration
+`php app/console doctrine:migrations:diff --env=local`
+
 # Entity listeners
 [Resource](http://docs.doctrine-project.org/en/latest/reference/events.html#entity-listeners)
 
