@@ -1,3 +1,7 @@
+# Regenerate trigers
+```
+    php app/console m:a:generate-triggers --env=local
+````
 # Hosts parameters
     `host.borrowers: l.mintos.lv
     host.investors: l.mintos.com`
