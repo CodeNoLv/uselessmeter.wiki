@@ -1,18 +1,22 @@
-# Regenerate trigers
+## Kill broken built-in server process
+1. Find process which uses 8000 port: `> lsof -i TCP:8000`
+2. Kill found process using its PID: `kill <PID>`
+
+## Regenerate trigers
 ```
     php app/console m:a:generate-triggers --env=local
 ````
-# Hosts parameters
+## Hosts parameters
     `host.borrowers: l.mintos.lv
     host.investors: l.mintos.com`
 
-#  Memcached problem on windows
+##  Memcached problem on windows
 * Open app/config/parameters.yml
 * Add at the end of the file as parameter:
 
 `aequasi_cache_default_type: file_system`
 
-# Setup and run new Symfony application
+## Setup and run new Symfony application
 * Open webserver root directory
 * Open CMD console in opened directory
 * Execute > php -r "readfile('http://symfony.com/installer');" > symfony
@@ -23,7 +27,7 @@
 
 [Reference](http://symfony.com/doc/current/book/installation.html#windows-systems)
 
-# Setup virtual host
+## Setup virtual host
 * Open webserver_directory/apache/conf/extra/httpd-vhosts.conf
 * Add at the end of the file and save:
 
@@ -50,7 +54,7 @@
 * Restart webserver
 * Open at browser http://my_project_name.local/app/example
 
-# Change application environment
+## Change application environment
 * Open directory my_project_name/web
 * Open .htaccess
 * Edit and save line:
@@ -61,5 +65,5 @@ to
 
 `RewriteRule .? %{ENV:BASE}/app_dev.php [L]`
 
-# Run local Symfony2 server
+## Run local Symfony2 server
 * `php app/console server:run --env=local --router=app/config/router_local.php`
