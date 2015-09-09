@@ -1,5 +1,5 @@
-## Kill broken built-in server process
-1. Find process which uses 8000 port: `> lsof -i TCP:8000`
+## Kill broken built-in server process (On linux)
+1. Find process which uses 8000 port: `lsof -i TCP:8000`
 2. Kill found process using its PID: `kill <PID>`
 
 ## Regenerate trigers
