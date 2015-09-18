@@ -8,3 +8,6 @@
     * Add two port forwards
         * Protocol = "TCP" | Host IP = "" | Host Port = 2222 | Guest IP = "" | Guest Port = 22
         * Protocol = "TCP" | Host IP = "" | Host Port = 2222 | Guest IP = "" | Guest Port = 22
+    * Start virtual machine
+* Open on Host machines browser http://localhost:8888/ and check if it renders "Apache2 Ubuntu Default Page"
+* In Host machines console execute `ssh -l <username> -p 2222 localhost` and login to virtual machines console
