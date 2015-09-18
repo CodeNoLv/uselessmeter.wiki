@@ -11,3 +11,5 @@
     * Start virtual machine
 * Open on Host machines browser http://localhost:8888/ and check if it renders "Apache2 Ubuntu Default Page"
 * In Host machines console execute `ssh -l <username> -p 2222 localhost` and login to virtual machines console
+* Set write permissions for your user for default Apache2 directory
+    * Execute `sudo chown <username> /var/www`
