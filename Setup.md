@@ -6,10 +6,6 @@
 ```
     php app/console m:a:generate-triggers --env=local
 ````
-## Hosts parameters
-    `host.borrowers: l.mintos.lv
-    host.investors: l.mintos.com`
-
 ##  Memcached problem on windows
 * Open app/config/parameters.yml
 * Add at the end of the file as parameter:
